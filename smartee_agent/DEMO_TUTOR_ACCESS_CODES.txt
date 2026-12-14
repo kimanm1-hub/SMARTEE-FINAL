@@ -1,0 +1,20 @@
+Tutor portal access codes for the LOCAL DEMO -- plaintext, so keep this file private
+and delete it before sharing the project folder. Real codes would be handed to each
+tutor individually (they are hashed in the database).
+
+T001  Sophia Salinas         KHA5VJ
+T002  Alicia Herrera         4AQ8Y9
+T003  Matthew Kimani         A4VR3U
+T004  Angelina Karpenok      8ZAV3L
+T005  Madison Rivera         WKW7PH
+T006  Jonathan Chavez        5JP5LL
+T007  Brady Crouch           HC979L
+T008  An Do                  VSQPDJ
+T009  Meitong Wu             MGBL6P
+T010  Josh Quinlan           CF8DPK
+T011  Lupe Aparicio          ZVMZB4
+T012  Jenny Han              9R7U7M
+T013  Lauren Pate            P8TTTZ
+T014  Dylan Camacho          YMR3DA
+T015  Christina Pace         7PCFU4
+T016  Robert LeMoyne         JKKLUR
